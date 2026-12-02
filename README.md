@@ -1,6 +1,6 @@
 # Ex. No.  - SIMULATION ANALYSIS ON FOUR BAR CHAIN MECHANISM
 
-## DATE: 
+## DATE: 2/12/2026
 
 ## AIM:
 
@@ -35,8 +35,8 @@
 
 
 
-### Name:
-### Register Number: 
+### Name:KAJORISHI S
+### Register Number: 26003460
 
 ## RESULT:
  ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated using virtual labs.
